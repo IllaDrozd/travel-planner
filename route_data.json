@@ -1,0 +1,50 @@
+[
+    {
+        "start_city": "Кодима",
+        "end_city": "Тернопіль",
+        "days": 12,
+        "travel_cost": 340.0,
+        "daily_expenses": {
+            "hotel": 0.0,
+            "food": 120.0,
+            "fun": 50.0
+        },
+        "total_trip_cost": 2380.0
+    },
+    {
+        "start_city": "Тернопіль",
+        "end_city": "Карпати",
+        "days": 3,
+        "travel_cost": 750.0,
+        "daily_expenses": {
+            "hotel": 1500.0,
+            "food": 0.0,
+            "fun": 216.0
+        },
+        "total_trip_cost": 5898.0
+    },
+    {
+        "start_city": "Волочиськ",
+        "end_city": "Закарпаття",
+        "days": 6,
+        "travel_cost": 500.0,
+        "daily_expenses": {
+            "hotel": 790.0,
+            "food": 350.0,
+            "fun": 900.0
+        },
+        "total_trip_cost": 12740.0
+    },
+    {
+        "start_city": "Тернопіль",
+        "end_city": "Дубно",
+        "days": 2,
+        "travel_cost": 260.0,
+        "daily_expenses": {
+            "hotel": 0.0,
+            "food": 0.0,
+            "fun": 0.0
+        },
+        "total_trip_cost": 260.0
+    }
+]

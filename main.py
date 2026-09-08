@@ -10,7 +10,6 @@ class TravelPlannerApp(QMainWindow):
         self.setWindowTitle("Планувальник маршрутів")
         self.setGeometry(100, 100, 700, 700)
 
-        # ДОДАЄМО ДИЗАЙН (QSS) ІЗ ГРАДІЄНТОМ
         self.setStyleSheet("""
             QMainWindow {
                 /* М'який небесно-блакитний градієнт */
@@ -88,12 +87,11 @@ class TravelPlannerApp(QMainWindow):
         """)
 
         self.central_widget = QWidget()
-        self.central_widget.setObjectName("centralWidget") # Важливо для прозорості
+        self.central_widget.setObjectName("centralWidget") 
         self.setCentralWidget(self.central_widget)
         self.main_layout = QVBoxLayout(self.central_widget)
         self.main_layout.setSpacing(15)
 
-        # 1. Блок маршруту
         route_layout = QHBoxLayout()
         self.start_label = QLabel("Звідки:")
         self.start_input = QLineEdit()
@@ -105,7 +103,6 @@ class TravelPlannerApp(QMainWindow):
         route_layout.addWidget(self.end_label)
         route_layout.addWidget(self.end_input)
 
-        # 2. Блок транспорту та тривалості
         transport_layout = QHBoxLayout()
         self.travel_cost_label = QLabel("Вартість доїзду (грн):")
         self.travel_cost_input = QLineEdit()
@@ -117,7 +114,6 @@ class TravelPlannerApp(QMainWindow):
         transport_layout.addWidget(self.days_label)
         transport_layout.addWidget(self.days_input)
 
-        # 3. Блок щоденних витрат
         daily_layout = QHBoxLayout()
         self.hotel_label = QLabel("Житло (/день):")
         self.hotel_input = QLineEdit()
@@ -133,7 +129,6 @@ class TravelPlannerApp(QMainWindow):
         daily_layout.addWidget(self.fun_label)
         daily_layout.addWidget(self.fun_input)
 
-        # 4. Кнопки керування
         self.add_button = QPushButton("Розрахувати та додати маршрут")
         self.add_button.clicked.connect(self.calculate_and_add)
         
@@ -145,7 +140,6 @@ class TravelPlannerApp(QMainWindow):
         self.load_button.setObjectName("loadButton")
         self.load_button.clicked.connect(self.load_data)
 
-        # 5. Списки та підсумки
         self.route_list = QListWidget()
         self.total_budget = 0
         self.budget_label = QLabel("<b>Загальний бюджет усіх поїздок: 0 грн</b>")
@@ -154,7 +148,6 @@ class TravelPlannerApp(QMainWindow):
         
         self.route_data = []
 
-        # Додаємо все на головний екран
         self.main_layout.addWidget(QLabel("<b>📍 Параметри маршруту:</b>"))
         self.main_layout.addLayout(route_layout)
         self.main_layout.addLayout(transport_layout)
